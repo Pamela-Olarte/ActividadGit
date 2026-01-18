@@ -36,8 +36,8 @@ public abstract class FigurasGeo {
  @Override
  public String toString() {
      return "COLOR: " + color.toUpperCase() +
-            "\nNÚMERO DE LADOS: " + numeroLados +
-            "\nÁREA: " + obtenerArea() +
-            "\nPERÍMETRO: " + obtenerPerimetro();
+            "\nNUMERO DE LADOS: " + numeroLados +
+            "\nAREA: " + obtenerArea() +
+            "\nPERIMETRO: " + obtenerPerimetro();
  }
 } 

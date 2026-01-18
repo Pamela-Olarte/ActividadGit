@@ -23,7 +23,7 @@ public class Circulo extends FigurasGeo {
 
  @Override
  public String toString() {
-     return "CÍRCULO\n" +
+     return "CIRCULO\n" +
             "RADIO: " + radio + "\n" +
             super.toString();
  }
