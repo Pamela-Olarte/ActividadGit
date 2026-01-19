@@ -3,13 +3,11 @@ import java.util.Scanner;
 //atributos
 public class Cuadrado extends FigurasGeo {
  private double lado;
-
+ 
  //constructor
- public Cuadrado(double lado, String color) {
-     super(color, 4);
+ public Cuadrado(double lado) {
      this.lado = lado;
  }
-
  //metodos
  @Override
  public double obtenerArea() {
@@ -31,8 +29,6 @@ public class Cuadrado extends FigurasGeo {
  public static Cuadrado crearCuadrado(Scanner sc) {
      System.out.print("Introduce el tamaño del lado: ");
      double lado = Double.parseDouble(sc.nextLine());
-     System.out.print("Introduce el color: ");
-     String color = sc.nextLine();
-     return new Cuadrado(lado, color);
+     return new Cuadrado(lado);
  }
 }

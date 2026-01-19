@@ -1,25 +1,21 @@
 
 //atributos
 public abstract class FigurasGeo {
- private String color;
+
  private int numeroLados;
  
  //constructor
- public FigurasGeo(String color, int numeroLados) {
-     this.color = color;
+ public FigurasGeo( int numeroLados) {
      this.numeroLados = numeroLados;
+ }
+
+ public FigurasGeo(){
+    
  }
 
  //get y set
  
- public String getColor() {
-     return color;
- }
- 
- public void setColor(String color) {
-		this.color=color;
-	}
-	
+ 	
 
  public int getNumeroLados() {
      return numeroLados;
@@ -35,7 +31,7 @@ public abstract class FigurasGeo {
 
  @Override
  public String toString() {
-     return "COLOR: " + color.toUpperCase() +
+     return 
             "\nNUMERO DE LADOS: " + numeroLados +
             "\nAREA: " + obtenerArea() +
             "\nPERIMETRO: " + obtenerPerimetro();

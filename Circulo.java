@@ -5,8 +5,7 @@ public class Circulo extends FigurasGeo {
  private double radio;
 
  //constructor
- public Circulo(double radio, String color) {
-     super(color, 0);
+ public Circulo(double radio) {
      this.radio = radio;
  }
 
@@ -31,8 +30,6 @@ public class Circulo extends FigurasGeo {
  public static Circulo crearCirculo(Scanner sc) {
      System.out.print("Introduce el radio: ");
      double radio = Double.parseDouble(sc.nextLine());
-     System.out.print("Introduce el color: ");
-     String color = sc.nextLine();
-     return new Circulo(radio, color);
+     return new Circulo(radio);
  }
 }
